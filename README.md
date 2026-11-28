@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-11-28 | [`gfg/2026-11-28_minimum-edges-between-two-vertices.js`](./gfg/2026-11-28_minimum-edges-between-two-vertices.js) | Minimum Edges Between Two Vertices |
 | 2026-11-27 | [`gfg/2026-11-27_path-exists-between-two-vertices.js`](./gfg/2026-11-27_path-exists-between-two-vertices.js) | Path Exists Between Two Vertices |
 | 2026-11-26 | [`gfg/2026-11-26_count-edges-in-graph.java`](./gfg/2026-11-26_count-edges-in-graph.java) | Count Edges in Graph |
 
@@ -22,7 +23,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-11-28 | [`frontend/2026-11-28_component.jsx`](./frontend/2026-11-28_component.jsx) | React Component |
 | 2026-11-27 | [`frontend/2026-11-27_component.jsx`](./frontend/2026-11-27_component.jsx) | React Component |
 | 2026-11-25 | [`frontend/2026-11-25_component.jsx`](./frontend/2026-11-25_component.jsx) | React Component |
-| 2026-11-24 | [`frontend/2026-11-24_component.jsx`](./frontend/2026-11-24_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-11-28 16:57:38 UTC*
+*Auto-updated on 2026-11-28 21:23:40 UTC*
