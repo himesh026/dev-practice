@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-11-29-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-11-30-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-11-30 | [`gfg/2026-11-30_count-paths-between-two-vertices.js`](./gfg/2026-11-30_count-paths-between-two-vertices.js) | Count Paths Between Two Vertices |
 | 2026-11-28 | [`gfg/2026-11-28_minimum-edges-between-two-vertices.js`](./gfg/2026-11-28_minimum-edges-between-two-vertices.js) | Minimum Edges Between Two Vertices |
 | 2026-11-27 | [`gfg/2026-11-27_path-exists-between-two-vertices.js`](./gfg/2026-11-27_path-exists-between-two-vertices.js) | Path Exists Between Two Vertices |
 | 2026-11-26 | [`gfg/2026-11-26_count-edges-in-graph.java`](./gfg/2026-11-26_count-edges-in-graph.java) | Count Edges in Graph |
@@ -22,7 +23,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-11-28 | [`frontend/2026-11-28_component.jsx`](./frontend/2026-11-28_component.jsx) | React Component |
 | 2026-11-27 | [`frontend/2026-11-27_component.jsx`](./frontend/2026-11-27_component.jsx) | React Component |
-| 2026-11-25 | [`frontend/2026-11-25_component.jsx`](./frontend/2026-11-25_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-11-29 01:11:17 UTC*
+*Auto-updated on 2026-11-30 01:53:41 UTC*
