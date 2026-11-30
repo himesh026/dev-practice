@@ -13,6 +13,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Date | File | Description |
 |------|------|-------------|
 | 2026-11-30 | [`gfg/2026-11-30_count-paths-between-two-vertices.js`](./gfg/2026-11-30_count-paths-between-two-vertices.js) | Count Paths Between Two Vertices |
+| 2026-11-30 | [`gfg/2026-11-30_undirected-graph-cycle.java`](./gfg/2026-11-30_undirected-graph-cycle.java) | Undirected Graph Cycle |
 | 2026-11-28 | [`gfg/2026-11-28_minimum-edges-between-two-vertices.js`](./gfg/2026-11-28_minimum-edges-between-two-vertices.js) | Minimum Edges Between Two Vertices |
 | 2026-11-27 | [`gfg/2026-11-27_path-exists-between-two-vertices.js`](./gfg/2026-11-27_path-exists-between-two-vertices.js) | Path Exists Between Two Vertices |
 | 2026-11-26 | [`gfg/2026-11-26_count-edges-in-graph.java`](./gfg/2026-11-26_count-edges-in-graph.java) | Count Edges in Graph |
@@ -31,7 +32,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-11-29 | [`backend/2026-11-29_service.js`](./backend/2026-11-29_service.js) | Backend Utility |
 | 2026-11-28 | [`backend/2026-11-28_service.js`](./backend/2026-11-28_service.js) | Backend Utility |
 | 2026-11-26 | [`backend/2026-11-26_service.js`](./backend/2026-11-26_service.js) | Backend Utility |
-| 2026-11-25 | [`backend/2026-11-25_service.js`](./backend/2026-11-25_service.js) | Backend Utility |
 
 ---
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-11-30 01:53:41 UTC*
+*Auto-updated on 2026-11-30 21:29:51 UTC*
