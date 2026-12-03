@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-03 | [`gfg/2026-12-03_m-coloring-problem.py`](./gfg/2026-12-03_m-coloring-problem.py) | M-Coloring Problem |
 | 2026-11-30 | [`gfg/2026-11-30_count-paths-between-two-vertices.js`](./gfg/2026-11-30_count-paths-between-two-vertices.js) | Count Paths Between Two Vertices |
 | 2026-11-30 | [`gfg/2026-11-30_undirected-graph-cycle.java`](./gfg/2026-11-30_undirected-graph-cycle.java) | Undirected Graph Cycle |
 
@@ -21,7 +22,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-12-02 | [`frontend/2026-12-02_component.jsx`](./frontend/2026-12-02_component.jsx) | React Component |
 | 2026-12-01 | [`frontend/2026-12-01_component.jsx`](./frontend/2026-12-01_component.jsx) | React Component |
-| 2026-11-28 | [`frontend/2026-11-28_component.jsx`](./frontend/2026-11-28_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-03 10:20:17 UTC*
+*Auto-updated on 2026-12-03 16:04:56 UTC*
