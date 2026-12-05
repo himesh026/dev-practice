@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-04-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-05-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,10 +12,10 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-05 | [`gfg/2026-12-05_count-strongly-connected-components.py`](./gfg/2026-12-05_count-strongly-connected-components.py) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_count-strongly-connected-components.js`](./gfg/2026-12-04_count-strongly-connected-components.js) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_directed-graph-cycle.java`](./gfg/2026-12-04_directed-graph-cycle.java) | Directed Graph Cycle |
 | 2026-12-03 | [`gfg/2026-12-03_m-coloring-problem.py`](./gfg/2026-12-03_m-coloring-problem.py) | M-Coloring Problem |
-| 2026-11-30 | [`gfg/2026-11-30_count-paths-between-two-vertices.js`](./gfg/2026-11-30_count-paths-between-two-vertices.js) | Count Paths Between Two Vertices |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-04 21:40:26 UTC*
+*Auto-updated on 2026-12-05 02:22:56 UTC*
