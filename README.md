@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-05-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-06-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-06 | [`gfg/2026-12-06_ancestor-nodes-in-dag.java`](./gfg/2026-12-06_ancestor-nodes-in-dag.java) | Ancestor Nodes in DAG |
 | 2026-12-05 | [`gfg/2026-12-05_ancestor-nodes-in-dag.js`](./gfg/2026-12-05_ancestor-nodes-in-dag.js) | Ancestor Nodes in DAG |
 | 2026-12-05 | [`gfg/2026-12-05_count-strongly-connected-components.py`](./gfg/2026-12-05_count-strongly-connected-components.py) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_count-strongly-connected-components.js`](./gfg/2026-12-04_count-strongly-connected-components.js) | Count Strongly Connected Components |
@@ -24,7 +25,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-12-05 | [`frontend/2026-12-05_component.jsx`](./frontend/2026-12-05_component.jsx) | React Component |
 | 2026-12-03 | [`frontend/2026-12-03_component.jsx`](./frontend/2026-12-03_component.jsx) | React Component |
-| 2026-12-02 | [`frontend/2026-12-02_component.jsx`](./frontend/2026-12-02_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-05 21:32:01 UTC*
+*Auto-updated on 2026-12-06 01:36:17 UTC*
