@@ -13,11 +13,11 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Date | File | Description |
 |------|------|-------------|
 | 2026-12-06 | [`gfg/2026-12-06_ancestor-nodes-in-dag.java`](./gfg/2026-12-06_ancestor-nodes-in-dag.java) | Ancestor Nodes in DAG |
+| 2026-12-06 | [`gfg/2026-12-06_shortest-path-with-at-most-k-nodes.py`](./gfg/2026-12-06_shortest-path-with-at-most-k-nodes.py) | Shortest Path with at most k Nodes |
 | 2026-12-05 | [`gfg/2026-12-05_ancestor-nodes-in-dag.js`](./gfg/2026-12-05_ancestor-nodes-in-dag.js) | Ancestor Nodes in DAG |
 | 2026-12-05 | [`gfg/2026-12-05_count-strongly-connected-components.py`](./gfg/2026-12-05_count-strongly-connected-components.py) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_count-strongly-connected-components.js`](./gfg/2026-12-04_count-strongly-connected-components.js) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_directed-graph-cycle.java`](./gfg/2026-12-04_directed-graph-cycle.java) | Directed Graph Cycle |
-| 2026-12-03 | [`gfg/2026-12-03_m-coloring-problem.py`](./gfg/2026-12-03_m-coloring-problem.py) | M-Coloring Problem |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-06 17:15:12 UTC*
+*Auto-updated on 2026-12-06 21:30:53 UTC*
