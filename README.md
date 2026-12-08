@@ -17,12 +17,12 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-05 | [`gfg/2026-12-05_ancestor-nodes-in-dag.js`](./gfg/2026-12-05_ancestor-nodes-in-dag.js) | Ancestor Nodes in DAG |
 | 2026-12-05 | [`gfg/2026-12-05_count-strongly-connected-components.py`](./gfg/2026-12-05_count-strongly-connected-components.py) | Count Strongly Connected Components |
 | 2026-12-04 | [`gfg/2026-12-04_count-strongly-connected-components.js`](./gfg/2026-12-04_count-strongly-connected-components.js) | Count Strongly Connected Components |
-| 2026-12-04 | [`gfg/2026-12-04_directed-graph-cycle.java`](./gfg/2026-12-04_directed-graph-cycle.java) | Directed Graph Cycle |
 
 ## 🎨 Frontend Components
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-08 | [`frontend/2026-12-08_component.jsx`](./frontend/2026-12-08_component.jsx) | React Component |
 | 2026-12-07 | [`frontend/2026-12-07_component.jsx`](./frontend/2026-12-07_component.jsx) | React Component |
 | 2026-12-05 | [`frontend/2026-12-05_component.jsx`](./frontend/2026-12-05_component.jsx) | React Component |
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-08 03:12:27 UTC*
+*Auto-updated on 2026-12-08 06:43:13 UTC*
