@@ -13,9 +13,9 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Date | File | Description |
 |------|------|-------------|
 | 2026-12-09 | [`gfg/2026-12-09_minimum-weight-cycle.js`](./gfg/2026-12-09_minimum-weight-cycle.js) | Minimum Weight Cycle |
+| 2026-12-09 | [`gfg/2026-12-09_shortest-cycle.py`](./gfg/2026-12-09_shortest-cycle.py) | Shortest Cycle |
 | 2026-12-06 | [`gfg/2026-12-06_ancestor-nodes-in-dag.java`](./gfg/2026-12-06_ancestor-nodes-in-dag.java) | Ancestor Nodes in DAG |
 | 2026-12-06 | [`gfg/2026-12-06_shortest-path-with-at-most-k-nodes.py`](./gfg/2026-12-06_shortest-path-with-at-most-k-nodes.py) | Shortest Path with at most k Nodes |
-| 2026-12-05 | [`gfg/2026-12-05_ancestor-nodes-in-dag.js`](./gfg/2026-12-05_ancestor-nodes-in-dag.js) | Ancestor Nodes in DAG |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-09 04:40:33 UTC*
+*Auto-updated on 2026-12-09 23:30:20 UTC*
