@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-10-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-11-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -14,12 +14,12 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-12-09 | [`gfg/2026-12-09_minimum-weight-cycle.js`](./gfg/2026-12-09_minimum-weight-cycle.js) | Minimum Weight Cycle |
 | 2026-12-09 | [`gfg/2026-12-09_shortest-cycle.py`](./gfg/2026-12-09_shortest-cycle.py) | Shortest Cycle |
-| 2026-12-06 | [`gfg/2026-12-06_ancestor-nodes-in-dag.java`](./gfg/2026-12-06_ancestor-nodes-in-dag.java) | Ancestor Nodes in DAG |
 
 ## 🎨 Frontend Components
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-11 | [`frontend/2026-12-11_component.jsx`](./frontend/2026-12-11_component.jsx) | React Component |
 | 2026-12-10 | [`frontend/2026-12-10_component.jsx`](./frontend/2026-12-10_component.jsx) | React Component |
 | 2026-12-08 | [`frontend/2026-12-08_component.jsx`](./frontend/2026-12-08_component.jsx) | React Component |
 | 2026-12-07 | [`frontend/2026-12-07_component.jsx`](./frontend/2026-12-07_component.jsx) | React Component |
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-10 08:47:14 UTC*
+*Auto-updated on 2026-12-11 01:38:53 UTC*
