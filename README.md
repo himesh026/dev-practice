@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-11 | [`gfg/2026-12-11_graph-diameter.py`](./gfg/2026-12-11_graph-diameter.py) | Graph Diameter |
 | 2026-12-09 | [`gfg/2026-12-09_minimum-weight-cycle.js`](./gfg/2026-12-09_minimum-weight-cycle.js) | Minimum Weight Cycle |
 | 2026-12-09 | [`gfg/2026-12-09_shortest-cycle.py`](./gfg/2026-12-09_shortest-cycle.py) | Shortest Cycle |
 
@@ -31,7 +32,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-10 | [`backend/2026-12-10_service.js`](./backend/2026-12-10_service.js) | Backend Utility |
 | 2026-12-09 | [`backend/2026-12-09_service.js`](./backend/2026-12-09_service.js) | Backend Utility |
 | 2026-12-08 | [`backend/2026-12-08_service.js`](./backend/2026-12-08_service.js) | Backend Utility |
-| 2026-12-06 | [`backend/2026-12-06_service.js`](./backend/2026-12-06_service.js) | Backend Utility |
 
 ---
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-11 01:38:53 UTC*
+*Auto-updated on 2026-12-11 10:06:14 UTC*
