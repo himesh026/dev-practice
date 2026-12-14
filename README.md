@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-13-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-14-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,10 +12,10 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-14 | [`gfg/2026-12-14_reachable-rooms.java`](./gfg/2026-12-14_reachable-rooms.java) | Reachable Rooms |
 | 2026-12-13 | [`gfg/2026-12-13_longest-cycle-in-special-graph.js`](./gfg/2026-12-13_longest-cycle-in-special-graph.js) | Longest Cycle in Special Graph |
 | 2026-12-13 | [`gfg/2026-12-13_reachable-rooms.java`](./gfg/2026-12-13_reachable-rooms.java) | Reachable Rooms |
 | 2026-12-11 | [`gfg/2026-12-11_graph-diameter.py`](./gfg/2026-12-11_graph-diameter.py) | Graph Diameter |
-| 2026-12-09 | [`gfg/2026-12-09_minimum-weight-cycle.js`](./gfg/2026-12-09_minimum-weight-cycle.js) | Minimum Weight Cycle |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-13 23:53:25 UTC*
+*Auto-updated on 2026-12-14 04:37:38 UTC*
