@@ -12,10 +12,10 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-15 | [`gfg/2026-12-15_level-of-node.java`](./gfg/2026-12-15_level-of-node.java) | Level of Node |
 | 2026-12-14 | [`gfg/2026-12-14_reachable-rooms.java`](./gfg/2026-12-14_reachable-rooms.java) | Reachable Rooms |
 | 2026-12-13 | [`gfg/2026-12-13_longest-cycle-in-special-graph.js`](./gfg/2026-12-13_longest-cycle-in-special-graph.js) | Longest Cycle in Special Graph |
 | 2026-12-13 | [`gfg/2026-12-13_reachable-rooms.java`](./gfg/2026-12-13_reachable-rooms.java) | Reachable Rooms |
-| 2026-12-11 | [`gfg/2026-12-11_graph-diameter.py`](./gfg/2026-12-11_graph-diameter.py) | Graph Diameter |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-15 10:59:42 UTC*
+*Auto-updated on 2026-12-15 14:57:34 UTC*
