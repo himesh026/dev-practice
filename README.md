@@ -14,10 +14,10 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-12-16 | [`gfg/2026-12-16_euler-circuit-and-path.java`](./gfg/2026-12-16_euler-circuit-and-path.java) | Euler Circuit and Path |
 | 2026-12-16 | [`gfg/2026-12-16_euler-circuit-and-path.js`](./gfg/2026-12-16_euler-circuit-and-path.js) | Euler Circuit and Path |
+| 2026-12-16 | [`gfg/2026-12-16_graph-is-tree-or-not.java`](./gfg/2026-12-16_graph-is-tree-or-not.java) | Graph is Tree or Not |
 | 2026-12-15 | [`gfg/2026-12-15_level-of-node.java`](./gfg/2026-12-15_level-of-node.java) | Level of Node |
 | 2026-12-14 | [`gfg/2026-12-14_reachable-rooms.java`](./gfg/2026-12-14_reachable-rooms.java) | Reachable Rooms |
 | 2026-12-13 | [`gfg/2026-12-13_longest-cycle-in-special-graph.js`](./gfg/2026-12-13_longest-cycle-in-special-graph.js) | Longest Cycle in Special Graph |
-| 2026-12-13 | [`gfg/2026-12-13_reachable-rooms.java`](./gfg/2026-12-13_reachable-rooms.java) | Reachable Rooms |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-16 09:10:22 UTC*
+*Auto-updated on 2026-12-16 18:59:19 UTC*
