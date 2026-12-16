@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-15-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-16-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-16 | [`gfg/2026-12-16_euler-circuit-and-path.js`](./gfg/2026-12-16_euler-circuit-and-path.js) | Euler Circuit and Path |
 | 2026-12-15 | [`gfg/2026-12-15_level-of-node.java`](./gfg/2026-12-15_level-of-node.java) | Level of Node |
 | 2026-12-14 | [`gfg/2026-12-14_reachable-rooms.java`](./gfg/2026-12-14_reachable-rooms.java) | Reachable Rooms |
 | 2026-12-13 | [`gfg/2026-12-13_longest-cycle-in-special-graph.js`](./gfg/2026-12-13_longest-cycle-in-special-graph.js) | Longest Cycle in Special Graph |
@@ -23,7 +24,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 |------|------|-------------|
 | 2026-12-15 | [`frontend/2026-12-15_component.jsx`](./frontend/2026-12-15_component.jsx) | React Component |
 | 2026-12-14 | [`frontend/2026-12-14_component.jsx`](./frontend/2026-12-14_component.jsx) | React Component |
-| 2026-12-11 | [`frontend/2026-12-11_component.jsx`](./frontend/2026-12-11_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-15 14:57:34 UTC*
+*Auto-updated on 2026-12-16 03:47:20 UTC*
