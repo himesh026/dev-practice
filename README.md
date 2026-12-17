@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-16-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-17-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -17,12 +17,12 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-16 | [`gfg/2026-12-16_graph-is-tree-or-not.java`](./gfg/2026-12-16_graph-is-tree-or-not.java) | Graph is Tree or Not |
 | 2026-12-15 | [`gfg/2026-12-15_level-of-node.java`](./gfg/2026-12-15_level-of-node.java) | Level of Node |
 | 2026-12-14 | [`gfg/2026-12-14_reachable-rooms.java`](./gfg/2026-12-14_reachable-rooms.java) | Reachable Rooms |
-| 2026-12-13 | [`gfg/2026-12-13_longest-cycle-in-special-graph.js`](./gfg/2026-12-13_longest-cycle-in-special-graph.js) | Longest Cycle in Special Graph |
 
 ## 🎨 Frontend Components
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-17 | [`frontend/2026-12-17_component.jsx`](./frontend/2026-12-17_component.jsx) | React Component |
 | 2026-12-15 | [`frontend/2026-12-15_component.jsx`](./frontend/2026-12-15_component.jsx) | React Component |
 | 2026-12-14 | [`frontend/2026-12-14_component.jsx`](./frontend/2026-12-14_component.jsx) | React Component |
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-16 18:59:19 UTC*
+*Auto-updated on 2026-12-17 01:22:34 UTC*
