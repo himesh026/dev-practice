@@ -13,6 +13,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Date | File | Description |
 |------|------|-------------|
 | 2026-12-20 | [`gfg/2026-12-20_longest-common-substring.js`](./gfg/2026-12-20_longest-common-substring.js) | Longest Common Substring |
+| 2026-12-20 | [`gfg/2026-12-20_longest-common-substring.py`](./gfg/2026-12-20_longest-common-substring.py) | Longest Common Substring |
 | 2026-12-16 | [`gfg/2026-12-16_euler-circuit-and-path.java`](./gfg/2026-12-16_euler-circuit-and-path.java) | Euler Circuit and Path |
 | 2026-12-16 | [`gfg/2026-12-16_euler-circuit-and-path.js`](./gfg/2026-12-16_euler-circuit-and-path.js) | Euler Circuit and Path |
 | 2026-12-16 | [`gfg/2026-12-16_graph-is-tree-or-not.java`](./gfg/2026-12-16_graph-is-tree-or-not.java) | Graph is Tree or Not |
@@ -22,7 +23,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Date | File | Description |
 |------|------|-------------|
 | 2026-12-17 | [`frontend/2026-12-17_component.jsx`](./frontend/2026-12-17_component.jsx) | React Component |
-| 2026-12-15 | [`frontend/2026-12-15_component.jsx`](./frontend/2026-12-15_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-20 14:39:28 UTC*
+*Auto-updated on 2026-12-20 17:57:15 UTC*
