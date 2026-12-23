@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-22-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-23-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-23 | [`gfg/2026-12-23_largest-permutation-with-corner-insertio.java`](./gfg/2026-12-23_largest-permutation-with-corner-insertio.java) | Largest Permutation with Corner Insertions |
 | 2026-12-22 | [`gfg/2026-12-22_total-point-counts-from-intervals.py`](./gfg/2026-12-22_total-point-counts-from-intervals.py) | Total Point Counts from Intervals |
 | 2026-12-21 | [`gfg/2026-12-21_original-array-from-prefix-sums.js`](./gfg/2026-12-21_original-array-from-prefix-sums.js) | Original Array from Prefix Sums |
 | 2026-12-20 | [`gfg/2026-12-20_longest-common-substring.js`](./gfg/2026-12-20_longest-common-substring.js) | Longest Common Substring |
@@ -31,7 +32,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-21 | [`backend/2026-12-21_service.js`](./backend/2026-12-21_service.js) | Backend Utility |
 | 2026-12-20 | [`backend/2026-12-20_service.js`](./backend/2026-12-20_service.js) | Backend Utility |
 | 2026-12-19 | [`backend/2026-12-19_service.js`](./backend/2026-12-19_service.js) | Backend Utility |
-| 2026-12-18 | [`backend/2026-12-18_service.js`](./backend/2026-12-18_service.js) | Backend Utility |
 
 ---
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-22 20:01:39 UTC*
+*Auto-updated on 2026-12-23 00:20:06 UTC*
