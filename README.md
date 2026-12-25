@@ -12,11 +12,11 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.js`](./gfg/2026-12-25_nth-term-of-product-sequence.js) | Nth Term of Product Sequence |
 | 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.py`](./gfg/2026-12-25_nth-term-of-product-sequence.py) | Nth Term of Product Sequence |
 | 2026-12-24 | [`gfg/2026-12-24_longest-equal-subarray-with-k-increments.py`](./gfg/2026-12-24_longest-equal-subarray-with-k-increments.py) | Longest Equal Subarray with K Increments |
 | 2026-12-23 | [`gfg/2026-12-23_largest-permutation-with-corner-insertio.java`](./gfg/2026-12-23_largest-permutation-with-corner-insertio.java) | Largest Permutation with Corner Insertions |
 | 2026-12-22 | [`gfg/2026-12-22_total-point-counts-from-intervals.py`](./gfg/2026-12-22_total-point-counts-from-intervals.py) | Total Point Counts from Intervals |
-| 2026-12-21 | [`gfg/2026-12-21_original-array-from-prefix-sums.js`](./gfg/2026-12-21_original-array-from-prefix-sums.js) | Original Array from Prefix Sums |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-25 00:02:55 UTC*
+*Auto-updated on 2026-12-25 15:48:33 UTC*
