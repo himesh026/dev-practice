@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-24-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-25-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.py`](./gfg/2026-12-25_nth-term-of-product-sequence.py) | Nth Term of Product Sequence |
 | 2026-12-24 | [`gfg/2026-12-24_longest-equal-subarray-with-k-increments.py`](./gfg/2026-12-24_longest-equal-subarray-with-k-increments.py) | Longest Equal Subarray with K Increments |
 | 2026-12-23 | [`gfg/2026-12-23_largest-permutation-with-corner-insertio.java`](./gfg/2026-12-23_largest-permutation-with-corner-insertio.java) | Largest Permutation with Corner Insertions |
 | 2026-12-22 | [`gfg/2026-12-22_total-point-counts-from-intervals.py`](./gfg/2026-12-22_total-point-counts-from-intervals.py) | Total Point Counts from Intervals |
@@ -31,7 +32,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-23 | [`backend/2026-12-23_service.js`](./backend/2026-12-23_service.js) | Backend Utility |
 | 2026-12-22 | [`backend/2026-12-22_service.js`](./backend/2026-12-22_service.js) | Backend Utility |
 | 2026-12-21 | [`backend/2026-12-21_service.js`](./backend/2026-12-21_service.js) | Backend Utility |
-| 2026-12-20 | [`backend/2026-12-20_service.js`](./backend/2026-12-20_service.js) | Backend Utility |
 
 ---
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-24 15:45:29 UTC*
+*Auto-updated on 2026-12-25 00:02:55 UTC*
