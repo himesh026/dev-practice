@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-25-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2026-12-26-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,12 +12,12 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-26 | [`gfg/2026-12-26_minimum-deques-to-sort-array.java`](./gfg/2026-12-26_minimum-deques-to-sort-array.java) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_minimum-deques-to-sort-array.js`](./gfg/2026-12-25_minimum-deques-to-sort-array.js) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.js`](./gfg/2026-12-25_nth-term-of-product-sequence.js) | Nth Term of Product Sequence |
 | 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.py`](./gfg/2026-12-25_nth-term-of-product-sequence.py) | Nth Term of Product Sequence |
 | 2026-12-24 | [`gfg/2026-12-24_longest-equal-subarray-with-k-increments.py`](./gfg/2026-12-24_longest-equal-subarray-with-k-increments.py) | Longest Equal Subarray with K Increments |
 | 2026-12-23 | [`gfg/2026-12-23_largest-permutation-with-corner-insertio.java`](./gfg/2026-12-23_largest-permutation-with-corner-insertio.java) | Largest Permutation with Corner Insertions |
-| 2026-12-22 | [`gfg/2026-12-22_total-point-counts-from-intervals.py`](./gfg/2026-12-22_total-point-counts-from-intervals.py) | Total Point Counts from Intervals |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-25 19:28:40 UTC*
+*Auto-updated on 2026-12-26 14:57:49 UTC*
