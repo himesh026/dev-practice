@@ -12,13 +12,13 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-27 | [`gfg/2026-12-27_sum-of-subarray-ranges.java`](./gfg/2026-12-27_sum-of-subarray-ranges.java) | Sum of Subarray Ranges |
 | 2026-12-27 | [`gfg/2026-12-27_sum-of-subarray-ranges.py`](./gfg/2026-12-27_sum-of-subarray-ranges.py) | Sum of Subarray Ranges |
 | 2026-12-26 | [`gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py`](./gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py) | Lexicographically Largest Bitonic Sequence |
 | 2026-12-26 | [`gfg/2026-12-26_minimum-deques-to-sort-array.java`](./gfg/2026-12-26_minimum-deques-to-sort-array.java) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_minimum-deques-to-sort-array.js`](./gfg/2026-12-25_minimum-deques-to-sort-array.js) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.js`](./gfg/2026-12-25_nth-term-of-product-sequence.js) | Nth Term of Product Sequence |
 | 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.py`](./gfg/2026-12-25_nth-term-of-product-sequence.py) | Nth Term of Product Sequence |
-| 2026-12-24 | [`gfg/2026-12-24_longest-equal-subarray-with-k-increments.py`](./gfg/2026-12-24_longest-equal-subarray-with-k-increments.py) | Longest Equal Subarray with K Increments |
 
 ## 🎨 Frontend Components
 
@@ -51,4 +51,4 @@ _Nothing yet._
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-27 18:36:27 UTC*
+*Auto-updated on 2026-12-27 23:41:05 UTC*
