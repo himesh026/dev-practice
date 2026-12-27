@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-27 | [`gfg/2026-12-27_sum-of-subarray-ranges.py`](./gfg/2026-12-27_sum-of-subarray-ranges.py) | Sum of Subarray Ranges |
 | 2026-12-26 | [`gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py`](./gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py) | Lexicographically Largest Bitonic Sequence |
 | 2026-12-26 | [`gfg/2026-12-26_minimum-deques-to-sort-array.java`](./gfg/2026-12-26_minimum-deques-to-sort-array.java) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_minimum-deques-to-sort-array.js`](./gfg/2026-12-25_minimum-deques-to-sort-array.js) | Minimum Deques to Sort Array |
@@ -29,9 +30,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 ## ⚙️ Backend Utilities
 
-| Date | File | Description |
-|------|------|-------------|
-| 2026-12-23 | [`backend/2026-12-23_service.js`](./backend/2026-12-23_service.js) | Backend Utility |
+_Nothing yet._
 
 ---
 
@@ -52,4 +51,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-27 15:26:32 UTC*
+*Auto-updated on 2026-12-27 18:36:27 UTC*
