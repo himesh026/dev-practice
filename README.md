@@ -17,12 +17,12 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-26 | [`gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py`](./gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py) | Lexicographically Largest Bitonic Sequence |
 | 2026-12-26 | [`gfg/2026-12-26_minimum-deques-to-sort-array.java`](./gfg/2026-12-26_minimum-deques-to-sort-array.java) | Minimum Deques to Sort Array |
 | 2026-12-25 | [`gfg/2026-12-25_minimum-deques-to-sort-array.js`](./gfg/2026-12-25_minimum-deques-to-sort-array.js) | Minimum Deques to Sort Array |
-| 2026-12-25 | [`gfg/2026-12-25_nth-term-of-product-sequence.js`](./gfg/2026-12-25_nth-term-of-product-sequence.js) | Nth Term of Product Sequence |
 
 ## 🎨 Frontend Components
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-29 | [`frontend/2026-12-29_component.jsx`](./frontend/2026-12-29_component.jsx) | React Component |
 | 2026-12-28 | [`frontend/2026-12-28_component.jsx`](./frontend/2026-12-28_component.jsx) | React Component |
 | 2026-12-27 | [`frontend/2026-12-27_component.jsx`](./frontend/2026-12-27_component.jsx) | React Component |
 | 2026-12-26 | [`frontend/2026-12-26_component.jsx`](./frontend/2026-12-26_component.jsx) | React Component |
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-29 02:53:05 UTC*
+*Auto-updated on 2026-12-29 16:36:55 UTC*
