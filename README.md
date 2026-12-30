@@ -12,10 +12,10 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2026-12-30 | [`gfg/2026-12-30_bridge-and-torch.py`](./gfg/2026-12-30_bridge-and-torch.py) | Bridge and Torch |
 | 2026-12-27 | [`gfg/2026-12-27_sum-of-subarray-ranges.java`](./gfg/2026-12-27_sum-of-subarray-ranges.java) | Sum of Subarray Ranges |
 | 2026-12-27 | [`gfg/2026-12-27_sum-of-subarray-ranges.py`](./gfg/2026-12-27_sum-of-subarray-ranges.py) | Sum of Subarray Ranges |
 | 2026-12-26 | [`gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py`](./gfg/2026-12-26_lexicographically-largest-bitonic-sequen.py) | Lexicographically Largest Bitonic Sequence |
-| 2026-12-26 | [`gfg/2026-12-26_minimum-deques-to-sort-array.java`](./gfg/2026-12-26_minimum-deques-to-sort-array.java) | Minimum Deques to Sort Array |
 
 ## 🎨 Frontend Components
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2026-12-30 01:16:47 UTC*
+*Auto-updated on 2026-12-30 16:16:29 UTC*
