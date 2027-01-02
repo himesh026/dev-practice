@@ -3,7 +3,7 @@
 A portfolio of daily coding practice: DSA problem-solving, React component development, and backend utility engineering.
 
 ![Activity](https://img.shields.io/badge/status-active-brightgreen)
-![Last Commit](https://img.shields.io/badge/last%20commit-2027-01-01-blue)
+![Last Commit](https://img.shields.io/badge/last%20commit-2027-01-02-blue)
 ![Total Files](https://img.shields.io/badge/files-10-orange)
 
 ---
@@ -12,6 +12,7 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 
 | Date | File | Description |
 |------|------|-------------|
+| 2027-01-02 | [`gfg/2027-01-02_subarrays-with-max-in-range.py`](./gfg/2027-01-02_subarrays-with-max-in-range.py) | Subarrays with Max in Range |
 | 2026-12-30 | [`gfg/2026-12-30_bridge-and-torch.py`](./gfg/2026-12-30_bridge-and-torch.py) | Bridge and Torch |
 
 ## 🎨 Frontend Components
@@ -22,7 +23,6 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | 2026-12-31 | [`frontend/2026-12-31_component.jsx`](./frontend/2026-12-31_component.jsx) | React Component |
 | 2026-12-30 | [`frontend/2026-12-30_component.jsx`](./frontend/2026-12-30_component.jsx) | React Component |
 | 2026-12-29 | [`frontend/2026-12-29_component.jsx`](./frontend/2026-12-29_component.jsx) | React Component |
-| 2026-12-28 | [`frontend/2026-12-28_component.jsx`](./frontend/2026-12-28_component.jsx) | React Component |
 
 ## ⚙️ Backend Utilities
 
@@ -52,4 +52,4 @@ A portfolio of daily coding practice: DSA problem-solving, React component devel
 | Backend | Node.js · Express · ES2022+ |
 
 ---
-*Auto-updated on 2027-01-01 16:47:27 UTC*
+*Auto-updated on 2027-01-02 01:09:19 UTC*
